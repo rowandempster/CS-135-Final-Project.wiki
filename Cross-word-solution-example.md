@@ -1,1 +1,1 @@
-![](http://tinypic.com/r/1691eg3/9)
+<a href="http://tinypic.com?ref=1691eg3" target="_blank"><img src="http://i67.tinypic.com/1691eg3.png" border="0" alt="Image and video hosting by TinyPic"></a>
