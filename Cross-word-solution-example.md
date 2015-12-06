@@ -1,1 +1,1 @@
-![](/Users/rowandempster/Documents/CS 135/assignment 10/mypuzz.png)
+![Picture](<a href="http://tinypic.com?ref=1691eg3" target="_blank"><img src="http://i67.tinypic.com/1691eg3.png" border="0" alt="Image and video hosting by TinyPic"></a>)
